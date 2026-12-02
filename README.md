@@ -1,31 +1,22 @@
-# 🚀 Proyecto de Servicio Social para la Fundación León XIII
+# 🌐 Mis proyectos web
 
-¡Hola! 👋 Este es mi repositorio personal donde iré documentando y compartiendo todo lo que hago durante mi servicio social en la **Fundación León XIII**.
+Proyectos web independientes, cada uno en su propia carpeta y con demo en vivo.
 
-## Sobre mí 🙋‍♀️
-Soy estudiante y me apasiona la tecnología, así que decidí enfocar mi servicio social en ayudar a la fundación automatizando procesos y facilitando su trabajo diario usando herramientas de Google.
+## Proyectos 🚀
 
-## ¿Qué hago aquí? 🤓
-Mi objetivo es crear scripts, plantillas y soluciones que hagan la vida más fácil al equipo de la fundación, para que puedan dedicar más tiempo a lo importante: ¡ayudar a los demás! 💚
+| | Proyecto | Descripción | Demo |
+| :---: | :--- | :--- | :---: |
+| 🥕 | **Veggie Crunch Store** | Tienda en línea de snacks de vegetales: catálogo con filtros, búsqueda y orden, carrito guardado en `localStorage` y pago simulado. JavaScript puro, sin frameworks. | [Ver sitio](https://miriamyi01.github.io/Websites/veggie-crunch-store/) |
+| 🏙️ | **Sorry City** | Mini juego web para móvil con estilo GTA: 5 misiones interactivas hechas con Canvas, SVG y animaciones CSS. | [Jugar](https://miriamyi01.github.io/Websites/sorry-city/) |
 
-## Herramientas que uso 🛠️
-- Google Sheets 📊
-- Google Drive 📁
-- Google Forms 📋
-- Google Apps Script 🤖
-- Google Calendar 📆
-
-## ¿Qué encontrarás en este repo? 📚
-- Automatizaciones y scripts listos para usar
-- Guías y tutoriales paso a paso
-- Ejemplos de integraciones entre apps de Google
-- Tips y recursos para la gestión digital
-
-## Mi meta 🎯
-Que todo lo que haga aquí ayude a que la fundación sea más eficiente y digital, ¡y que cualquiera pueda aprovecharlo después!
+## Tecnologías que uso 🛠️
 
 <p align="center">
-  <img src="https://nforceit.com.au/wp-content/uploads/2023/10/nforceit-partner-google-workspace-logo.png" width="320" alt="Google Workspace Logo"/>
+  <img src="https://img.shields.io/badge/HTML5-8C29E2?style=flat-square&logo=html5&logoColor=white">
+  <img src="https://img.shields.io/badge/CSS3-DB4078?style=flat-square&logo=css3&logoColor=white">
+  <img src="https://img.shields.io/badge/JavaScript-8C29E2?style=flat-square&logo=javascript&logoColor=white">
+  <img src="https://img.shields.io/badge/GitHub%20Pages-DB4078?style=flat-square&logo=githubpages&logoColor=white">
 </p>
 
-> _"La tecnología también puede ser solidaria."_ ✨
+## Mi meta 🎯
+Crear proyectos web útiles, responsivos y fáciles de usar, pensados para que cualquier persona pueda aprovecharlos desde su celular o su computadora. ✨
